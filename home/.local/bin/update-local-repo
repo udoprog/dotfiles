@@ -5,7 +5,7 @@ set -euo pipefail
 REPO="${LOCAL_REPO:-$HOME/rpms-local}"
 
 src=("$@")
-[[ ${#src[@]} -gt 0 ]] || src=("$HOME/rpmbuild/RPMS/x86_64")
+[[ {% raw %}${#src[@]}{% endraw %} -gt 0 ]] || src=("$HOME/rpmbuild/RPMS/x86_64")
 
 for dir in "${src[@]}"; do
 	[[ -e $dir ]] || {

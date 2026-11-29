@@ -37,7 +37,7 @@ systems:
     - type: copy-dir
       from: home
       to: home://
-      templates: true
+      templates: jinja
     # copy files into my vim directory.
     - type: copy-dir
       from: nvim

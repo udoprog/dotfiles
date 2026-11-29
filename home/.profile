@@ -1,4 +1,3 @@
-# quickcfg: email, name
 candidates=()
 
 if [[ ! -z $HOME ]]; then
@@ -19,6 +18,6 @@ else
 fi
 
 export CORRECT_IGNORE='_*:.*'
-export DEBEMAIL="{{email}}"
-export DEBFULLNAME="{{name}}"
+export DEBEMAIL="{{ email }}"
+export DEBFULLNAME="{{ name }}"
 export PATH

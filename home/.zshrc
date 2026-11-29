@@ -1,10 +1,9 @@
-# quickcfg: zsh_theme, zsh_plugins:array
 ZSH=$HOME/.oh-my-zsh
-ZSH_THEME="{{zsh_theme}}"
+ZSH_THEME="{{ zsh_theme }}"
 plugins=(
-{{#each zsh_plugins}}
-  {{this.name}}
-{{/each}}
+{% for plugin in all.zsh_plugins %}
+  {{ plugin.name }}
+{% endfor %}
 )
 
 if [[ $ZSH_HAS_PROFILE != "yes" ]]; then
