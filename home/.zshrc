@@ -35,9 +35,6 @@ _zsh_terminal_set_256color()
 _zsh_terminal_set_256color
 unset -f _zsh_terminal_set_256color
 
-alias system-install="sudo emerge -tavuND --with-bdeps=y --verbose-conflicts @world"
-alias system-update="sudo eix-sync"
-
 if command -v nvim -> /dev/null; then
     alias vim=nvim
 fi
