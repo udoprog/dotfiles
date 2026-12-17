@@ -74,4 +74,4 @@ path = "home://.config/nvim/autoload/plug.vim"
 
 [[systems]]
 type = "path"
-paths = ["qc://home/.radicle/bin", "qc://home/.local/bin"]
+paths = ["qc://home/.radicle/bin", "qc://home/.local/bin", "qc://home/.cargo/bin"]
