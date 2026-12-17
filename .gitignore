@@ -1,4 +1,1 @@
-/secrets.yml
-/.state.yml
-/.state
-/.submodules
+/secrets.toml

@@ -1,0 +1,22 @@
+ca_certs = "/etc/ssl/certs/ca-certificates.crt"
+
+packages = [
+    "app-editors/neovim",
+    "dev-vcs/git",
+    "net-libs/nodejs",
+    "app-misc/tmux",
+    "app-shells/zsh",
+    "dev-lang/python",
+    "dev-lang/ruby",
+    "dev-ruby/rake",
+    "net-irc/quassel",
+    "net-p2p/transmission",
+    "dev-util/ctags",
+    "dev-util/cscope",
+    "net-misc/clusterssh",
+    "net-misc/pssh",
+    "app-misc/jq",
+    "media-gfx/gimp",
+    "dev-util/cmake",
+    "mail-filter/procmail",
+]

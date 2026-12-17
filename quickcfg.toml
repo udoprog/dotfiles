@@ -1,0 +1,73 @@
+git_refresh = "3d"
+package_refresh = "1d"
+
+hierarchy = [
+    "secrets.toml",
+    "db/common.toml",
+    "db/os/{os}.toml",
+    "db/distro/{distro}.toml",
+    "db/{profile}.toml",
+]
+
+# Install components from `rust::components` using rustup.
+[[systems]]
+type = "install"
+requires = ["rust-toolchains"]
+provider = "rust components"
+
+# Install toolchains from `rust::toolchains` using rustup.
+[[systems]]
+type = "install"
+id = "rust-toolchains"
+requires = ["download-and-run"]
+provider = "rust toolchains"
+
+# Install crates from `cargo::packages` using cargo.
+[[systems]]
+type = "install"
+provider = "cargo"
+
+# Install packages from `packages` using default provider.
+[[systems]]
+type = "install"
+
+# Like up things to download and run from the `download-and-run` key.
+[[systems]]
+type = "from-db"
+id = "download-and-run"
+system = "download-and-run"
+key = "download-and-run"
+
+[[systems]]
+type = "only-for"
+os = "unix"
+
+# copy files into my home directory.
+[[systems.systems]]
+type = "copy-dir"
+from = "home"
+to = "home://"
+templates = "jinja"
+
+# copy files into my vim directory.
+[[systems.systems]]
+type = "copy-dir"
+from = "nvim"
+to = "home://.config/nvim"
+
+# Download and install oh-my-zsh.
+[[systems.systems]]
+type = "git-sync"
+id = "install-oh-my-zsh"
+remote = "https://github.com/robbyrussell/oh-my-zsh.git"
+path = "home://.oh-my-zsh"
+
+# Install packages from `pip3::packages` using pip3.
+[[systems.systems]]
+type = "install"
+provider = "pip3"
+
+[[systems.systems]]
+type = "download"
+url = "https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim"
+path = "home://.config/nvim/autoload/plug.vim"

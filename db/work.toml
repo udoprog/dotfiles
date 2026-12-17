@@ -1,0 +1,3 @@
+primary_mail = "work"
+tmux_prefix = "C-a"
+zsh_theme = "robbyrussell"

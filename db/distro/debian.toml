@@ -1,0 +1,12 @@
+packages = [
+    "ruby",
+    "neovim",
+    "zsh",
+    "htop",
+    "sysstat",
+    "quassel-client",
+    "emacs",
+    "jq",
+    "ifstat",
+    "python3-pip",
+]

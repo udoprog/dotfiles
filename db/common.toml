@@ -1,0 +1,24 @@
+zsh_theme = "robbyrussell"
+primary_mail = "personal"
+mail = []
+
+"cargo::packages" = ["ripgrep"]
+
+"rust::components" = [
+    "clippy",
+    "rustfmt",
+    "miri",
+]
+
+"rust::toolchains" = [
+    "nightly",
+    "stable",
+]
+
+"pip3::packages" = ["PyYAML"]
+
+[[zsh_plugins]]
+name = "git"
+
+[[zsh_plugins]]
+name = "jj"

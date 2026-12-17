@@ -1,0 +1,11 @@
+ca_certs = "/etc/ssl/certs/ca-bundle.crt"
+
+packages = [
+    "git",
+    "tmux",
+    "zsh",
+    "python3",
+    "jq",
+    "cmake",
+    "gcc-c++",
+]
